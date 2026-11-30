@@ -24,6 +24,7 @@ A responsive Netflix-inspired landing page built using HTML and CSS.
 | [0050-powx-n](https://github.com/AishwarySharma23/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/AishwarySharma23/leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/AishwarySharma23/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/AishwarySharma23/leetcode/tree/master/0326-power-of-three) |
 ## Array
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A responsive Netflix-inspired landing page built using HTML and CSS.
 | [0002-add-two-numbers](https://github.com/AishwarySharma23/leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/AishwarySharma23/leetcode/tree/master/0050-powx-n) |
 | [0096-unique-binary-search-trees](https://github.com/AishwarySharma23/leetcode/tree/master/0096-unique-binary-search-trees) |
+| [0326-power-of-three](https://github.com/AishwarySharma23/leetcode/tree/master/0326-power-of-three) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AishwarySharma23/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0633-sum-of-square-numbers](https://github.com/AishwarySharma23/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AishwarySharma23/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
