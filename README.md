@@ -38,6 +38,7 @@ A responsive Netflix-inspired landing page built using HTML and CSS.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AishwarySharma23/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AishwarySharma23/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AishwarySharma23/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AishwarySharma23/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AishwarySharma23/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/AishwarySharma23/leetcode/tree/master/2256-minimum-average-difference) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AishwarySharma23/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -53,6 +54,7 @@ A responsive Netflix-inspired landing page built using HTML and CSS.
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AishwarySharma23/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/AishwarySharma23/leetcode/tree/master/0496-next-greater-element-i) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AishwarySharma23/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AishwarySharma23/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AishwarySharma23/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |
@@ -106,6 +108,7 @@ A responsive Netflix-inspired landing page built using HTML and CSS.
 | [0005-longest-palindromic-substring](https://github.com/AishwarySharma23/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AishwarySharma23/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/AishwarySharma23/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AishwarySharma23/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AishwarySharma23/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AishwarySharma23/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AishwarySharma23/leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -234,4 +237,8 @@ A responsive Netflix-inspired landing page built using HTML and CSS.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AishwarySharma23/leetcode/tree/master/1201-ugly-number-iii) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AishwarySharma23/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
